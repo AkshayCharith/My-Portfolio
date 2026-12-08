@@ -1,0 +1,52 @@
+.contact {
+    background-color: white;
+    padding: 40px;
+    margin: 35px 0px;
+    margin-right: 20px;
+    border: 0.3px solid rgb(235, 230, 230);
+    border-radius: 45px;
+}
+.heading {
+    color: gray;
+    font-size: 20px;
+}
+
+.contact .text {
+    font-size: 50px;
+}
+
+.navigation {
+    padding: 5px;
+}
+
+.navigation .email {
+    padding: 13px;
+    background-color: rgb(12, 12, 12);
+    color: whitesmoke;
+    border-radius: 20px;
+}
+
+.email:hover {
+    background-color: rgb(70, 69, 69);
+    color: rgb(222, 213, 213);
+}
+
+/* @keyframes animate {
+    from {
+        opacity: 1;
+        traslateY(3px);
+    }
+} */
+
+.my-projects {
+    background-color: whitesmoke;
+    padding: 40px;
+    border-radius: 40px;
+
+}
+
+.project-text {
+    font-size: 20px;
+}
+
+

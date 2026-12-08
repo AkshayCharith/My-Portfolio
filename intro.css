@@ -1,0 +1,42 @@
+.hello {
+    font-size: 100px;
+}
+.sub-heading {
+    font-size: 80px;
+}
+
+.nav-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin: 5px;
+    padding: 4px;
+}
+
+.see {
+    background-color: rgb(12, 12, 12);
+    color: whitesmoke;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.see:hover {
+    background-color: white;
+    color: rgb(12, 12, 12);
+    transition: opacity 0.2;
+    transition-delay: 0.15s;
+}
+
+.nav-icons .hi {
+    background-color: rgb(255, 255, 255);
+    color: rgb(33, 32, 32);
+    padding: 15px;
+    border-radius: 20px;
+}
+.hi:hover {
+    background-color: rgb(12, 12, 12);
+    color: rgb(255, 255, 255);
+    transition: opacity 0.2;
+    transition-delay: 0.15s;
+}
+
